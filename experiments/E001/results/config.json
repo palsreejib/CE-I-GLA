@@ -1,0 +1,21 @@
+{
+  "weights": "ResNet152_Weights.IMAGENET1K_V2",
+  "seeds": [
+    42
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 25,
+  "lr": 0.001,
+  "batch": 32,
+  "optimizer": "Adam",
+  "input": "224x224, no crop",
+  "batchnorm": "frozen",
+  "images": 395,
+  "torch": "2.4.1+cu121"
+}
