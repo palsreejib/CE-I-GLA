@@ -20,6 +20,7 @@ env/
 # Generated outputs
 outputs/
 logs/
+runs/
 
 # Trained models
 checkpoints/
@@ -38,4 +39,9 @@ Thumbs.db
 /103v2_PLAN
 PhaseNet/phasenet_mags.npz
 
-PhaseNet/phasenet_mags.npz
+# Claude Code (all levels, never committed)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+/STATUS.md
+ 
