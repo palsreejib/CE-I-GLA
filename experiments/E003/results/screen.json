@@ -1,0 +1,21 @@
+{
+  "winner": "longer_band",
+  "results": {
+    "v2_training": {
+      "training": 0.06891196221113205,
+      "validation": 0.06994984298944473
+    },
+    "longer": {
+      "training": 0.05125170573592186,
+      "validation": 0.05246726796030998
+    },
+    "longer_band": {
+      "training": 0.035164620727300644,
+      "validation": 0.03603716194629669
+    },
+    "longer_band_mirror": {
+      "training": 0.035890668630599976,
+      "validation": 0.036716170608997345
+    }
+  }
+}
