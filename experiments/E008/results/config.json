@@ -1,0 +1,20 @@
+{
+  "weights": "Res1dNet31_mAP=0.365.pth",
+  "epochs": 25,
+  "batch": 32,
+  "lr": 0.001,
+  "optimizer": "Adam",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "torch": "2.4.1+cu121"
+}
