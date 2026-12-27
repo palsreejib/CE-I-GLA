@@ -39,6 +39,9 @@ Thumbs.db
 /103v2_PLAN
 PhaseNet/phasenet_mags.npz
 
+# Experiment plans and result notes (kept locally only)
+experiments/**/*.md
+
 # Claude Code (all levels, never committed)
 .claude/
 CLAUDE.md
